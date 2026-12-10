@@ -1,0 +1,18 @@
+{
+  "nome": "Tornozeleira Bolinhas",
+  "categoria": "tornozeleiras",
+  "imagens": [
+    {
+      "foto": "/img/produtos/tornozeleira-bolinhas-1.webp"
+    }
+  ],
+  "preco": 24.99,
+  "precoAntigo": 34.99,
+  "material": "Aço inoxidável",
+  "descricao": "Delicada e minimalista, a Tornozeleira Bolinhas é perfeita para quem ama acessórios discretos e elegantes. Seu design com pequenas bolinhas traz um charme especial, valorizando os pés com leveza e sofisticação. Ideal para passeios, viagens, dias de verão e para complementar os looks do dia a dia.",
+  "detalhes": [],
+  "tamanhos": [],
+  "destaque": false,
+  "ativo": true,
+  "data": "2026-12-10T19:13:20.000Z"
+}

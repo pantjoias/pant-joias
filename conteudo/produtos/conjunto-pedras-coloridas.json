@@ -1,0 +1,20 @@
+{
+  "nome": "Conjunto Pedras Coloridas",
+  "categoria": "conjuntos",
+  "imagens": [
+    {
+      "foto": "/img/produtos/conjunto-pedras-coloridas-1.webp"
+    }
+  ],
+  "preco": 40,
+  "descricao": "Colar e pulseira com pedrinhas coloridas que combinam entre si. Um conjunto leve e encantador, ótimo para usar junto ou presentear.",
+  "detalhes": [
+    {
+      "detalhe": "Acompanha colar e pulseira"
+    }
+  ],
+  "tamanhos": [],
+  "destaque": false,
+  "ativo": false,
+  "data": "2026-12-10T19:13:20.000Z"
+}

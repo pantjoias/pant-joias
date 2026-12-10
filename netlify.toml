@@ -1,0 +1,11 @@
+[build]
+  command = "node scripts/gerar-produtos.mjs"
+  publish = "."
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex"

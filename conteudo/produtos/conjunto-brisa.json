@@ -1,0 +1,17 @@
+{
+  "nome": "Conjunto Brisa",
+  "categoria": "conjuntos",
+  "imagens": [
+    {
+      "foto": "/img/produtos/conjunto-brisa-1.webp"
+    }
+  ],
+  "preco": 39.99,
+  "material": "Aço inoxidável",
+  "descricao": "Inspirado na beleza do mar, o Conjunto Brisa une delicadeza e charme em cada detalhe. Com pingentes de conchas e estrelas-do-mar, é perfeito para quem ama acessórios com um toque praiano e sofisticado. Ideal para passeios, viagens, dias de verão e ocasiões especiais. Uma combinação encantadora para deixar seu visual ainda mais especial!",
+  "detalhes": [],
+  "tamanhos": [],
+  "destaque": true,
+  "ativo": true,
+  "data": "2026-12-10T19:13:20.000Z"
+}

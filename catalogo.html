@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo | Pant Joias</title>
+  <meta name="claude:search" content="Catálogo da loja Pant Joias com brincos, colares, pulseiras e anéis em aço inoxidável e folheados. A pessoa filtra por categoria e material, busca pelo nome, ordena por preço e adiciona peças à sacola. Visual de joalheria de luxo em marfim e dourado.">
+  <meta name="description" content="Catálogo completo da Pant Joias: brincos, colares, pulseiras e anéis.">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="catalogo">
+  <div id="cabecalho"></div>
+  <main>
+    <section class="cabeca-pagina">
+      <div class="container">
+        <nav class="migalhas" aria-label="Você está em"><a href="index.html">Início</a> / <span id="migalha-atual">Catálogo</span></nav>
+        <h1 id="titulo">Catálogo</h1>
+        <p id="frase"></p>
+      </div>
+    </section>
+    <section class="container">
+      <div class="filtros">
+        <div class="chips" id="chips" role="group" aria-label="Categorias"></div>
+        <div class="controles">
+          <input class="campo busca" id="busca" type="search" placeholder="Buscar peça…" aria-label="Buscar peça">
+          <select class="campo" id="material" aria-label="Material"></select>
+          <select class="campo" id="ordem" aria-label="Ordenar">
+            <option value="relevancia">Mais relevantes</option>
+            <option value="menor">Menor preço</option>
+            <option value="maior">Maior preço</option>
+            <option value="nome">Nome (A–Z)</option>
+          </select>
+        </div>
+      </div>
+      <p class="resultado-info" id="info"></p>
+      <div class="grade-produtos" id="grade"><p class="carregando" style="grid-column:1/-1">Carregando peças…</p></div>
+      <div style="height:80px"></div>
+    </section>
+  </main>
+  <div id="rodape"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/categorias.js"></script>
+  <script src="js/produtos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

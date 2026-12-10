@@ -1,0 +1,19 @@
+{
+  "nome": "Pulseira Trevos",
+  "categoria": "pulseiras",
+  "imagens": [
+    {
+      "foto": "/img/produtos/pulseira-trevos-1.webp"
+    }
+  ],
+  "preco": 29.99,
+  "precoAntigo": 35,
+  "material": "Aço inoxidável",
+  "descricao": "Delicadas e cheias de estilo, as Pulseiras Trevos são perfeitas para quem ama acessórios que unem elegância e personalidade. Com pingentes de trevo na cor preta e acabamento sofisticado, são ideais para o dia a dia ou ocasiões especiais. Combine com outros acessórios e crie composições modernas e encantadoras!",
+  "detalhes": [],
+  "tamanhos": [],
+  "selo": "Mais vendido",
+  "destaque": true,
+  "ativo": true,
+  "data": "2026-12-10T19:13:20.000Z"
+}

@@ -1,0 +1,16 @@
+{
+  "nome": "Colar Pedras Coloridas",
+  "categoria": "colares",
+  "imagens": [
+    {
+      "foto": "/img/produtos/colar-pedras-coloridas-1.webp"
+    }
+  ],
+  "preco": 35,
+  "descricao": "Corrente delicada com pedrinhas coloridas em tons suaves. Alegre e cheia de personalidade, perfeita para dar cor a qualquer produção.",
+  "detalhes": [],
+  "tamanhos": [],
+  "destaque": false,
+  "ativo": true,
+  "data": "2026-12-10T19:13:20.000Z"
+}

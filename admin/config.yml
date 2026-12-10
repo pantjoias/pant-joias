@@ -1,0 +1,84 @@
+# Painel da loja Pant Joias (Sveltia CMS)
+backend:
+  name: github
+  repo: pantjoias/pant-joias
+  branch: main
+  commit_messages:
+    create: "Nova peça: {{slug}}"
+    update: "Peça atualizada: {{slug}}"
+    delete: "Peça removida: {{slug}}"
+    uploadMedia: "Foto enviada: {{path}}"
+    deleteMedia: "Foto removida: {{path}}"
+
+media_folder: img/produtos
+public_folder: /img/produtos
+
+# Fotos: reduz e converte automaticamente para carregar rápido no site
+media_libraries:
+  all:
+    transformations:
+      raster_image:
+        format: webp
+        quality: 85
+        width: 1400
+        height: 1400
+
+site_url: /
+display_url: /
+logo_url: /img/logo-onca.png
+
+collections:
+  - name: produtos
+    label: Peças
+    label_singular: Peça
+    description: Cadastre, edite e esconda as peças da loja. As mudanças aparecem no site em cerca de 1 minuto.
+    folder: conteudo/produtos
+    format: json
+    extension: json
+    create: true
+    delete: true
+    slug: "{{nome}}"
+    identifier_field: nome
+    summary: "{{nome}} · {{categoria}} · R$ {{preco}}"
+    thumbnail: imagens.*.foto
+    sortable_fields: [nome, preco, data, categoria]
+    view_filters:
+      - { label: "Escondidas", field: ativo, pattern: false }
+      - { label: "Destaques", field: destaque, pattern: true }
+    view_groups:
+      - { label: Categoria, field: categoria }
+    fields:
+      - { label: Nome da peça, name: nome, widget: string }
+      - label: Categoria
+        name: categoria
+        widget: select
+        options:
+          - { label: Conjuntos, value: conjuntos }
+          - { label: Brincos, value: brincos }
+          - { label: Colares, value: colares }
+          - { label: Pulseiras, value: pulseiras }
+          - { label: Anéis, value: aneis }
+          - { label: Tornozeleiras, value: tornozeleiras }
+      - label: Fotos
+        name: imagens
+        widget: list
+        hint: A primeira foto é a principal. Arraste para mudar a ordem.
+        field: { label: Foto, name: foto, widget: image }
+      - { label: Preço (R$), name: preco, widget: number, value_type: float, min: 0, step: 0.01, required: false, hint: "Deixe vazio para mostrar “Preço sob consulta”." }
+      - { label: Preço antigo (R$), name: precoAntigo, widget: number, value_type: float, min: 0, step: 0.01, required: false, hint: "Opcional: mostra o preço riscado (desconto)." }
+      - label: Material
+        name: material
+        widget: select
+        required: false
+        options: ["Aço inoxidável", "Aço inoxidável dourado", "Aço inoxidável rosé", "Folheado a ouro 18k", "Folheado a prata", "Folheado a ródio"]
+      - { label: Descrição, name: descricao, widget: text, required: false }
+      - { label: Detalhes, name: detalhes, widget: list, required: false, hint: "Medidas, fecho, banho… um por linha.", field: { label: Detalhe, name: detalhe, widget: string } }
+      - { label: Tamanhos (anéis), name: tamanhos, widget: list, required: false, hint: "Só para anéis. Ex.: 14, 15, 16", field: { label: Tamanho, name: tamanho, widget: string } }
+      - label: Selo
+        name: selo
+        widget: select
+        required: false
+        options: ["Novo", "Mais vendido", "Oferta", "Últimas unidades"]
+      - { label: Destaque na página inicial, name: destaque, widget: boolean, default: false }
+      - { label: Disponível na loja, name: ativo, widget: boolean, default: true, hint: "Desligue para esconder a peça sem apagar." }
+      - { label: Data de cadastro, name: data, widget: datetime, required: false, default: "{{now}}", hint: "Peças mais novas aparecem primeiro." }

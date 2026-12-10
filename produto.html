@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produto | Pant Joias</title>
+  <meta name="claude:search" content="Página de produto da Pant Joias com galeria de fotos, preço, parcelamento, descrição, escolha de tamanho do aro e quantidade. A pessoa adiciona a peça à sacola ou compra direto pelo WhatsApp. Visual de joalheria de luxo.">
+  <meta name="description" content="Detalhes da peça, fotos, preço e compra pelo WhatsApp.">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="produto">
+  <div id="cabecalho"></div>
+  <main>
+    <div class="container" style="padding-top:28px">
+      <nav class="migalhas" aria-label="Você está em"><a href="index.html">Início</a> / <a href="catalogo.html">Catálogo</a> / <a id="migalha-cat" href="catalogo.html"></a> / <span id="migalha-atual"></span></nav>
+    </div>
+    <section class="container pagina-produto" id="produto"><p class="carregando" style="grid-column:1/-1">Carregando peças…</p></section>
+    <section class="container compre-junto" id="compre-junto" hidden></section>
+    <section class="faixa" id="secao-confira" style="padding-top:0">
+      <div class="container">
+        <div class="cabeca-secao"><div><div class="sobretitulo">Mais peças para você</div><h2>Confira também</h2></div><a class="link-sublinhado" href="catalogo.html">Ver todo o catálogo</a></div>
+        <div class="grade-produtos" id="relacionados"></div>
+      </div>
+    </section>
+  </main>
+  <div id="rodape"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/categorias.js"></script>
+  <script src="js/produtos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
