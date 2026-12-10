@@ -23,9 +23,9 @@ media_libraries:
         width: 1400
         height: 1400
 
-site_url: /
-display_url: /
-logo_url: /img/logo-onca.png
+site_url: https://pant-joias.netlify.app
+display_url: https://pant-joias.netlify.app
+logo_url: https://pant-joias.netlify.app/img/logo-onca.png
 
 collections:
   - name: produtos
