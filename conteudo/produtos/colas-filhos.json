@@ -1,16 +1,16 @@
 {
-  "nome": "Colas Filhos",
+  "nome": "Colar Filhos",
   "categoria": "colares",
   "imagens": [
-    {
-      "foto": "/img/produtos/colas-filhos-1.webp"
-    }
+    "/img/produtos/colas-filhos-1.webp"
   ],
   "preco": 35,
-  "material": "Aço inoxidável",
+  "precoAntigo": null,
+  "material": "Aço inoxidável dourado",
   "descricao": "Uma joia cheia de significado, que representa o amor mais puro e especial: o amor de mãe! Com delicados pingentes de filhos, é perfeito para quem deseja carregar esse sentimento sempre pertinho do coração. Ideal para o dia a dia e ocasiões especiais, além de ser uma linda opção de presente para mães.",
   "detalhes": [],
   "tamanhos": [],
+  "selo": "",
   "destaque": false,
   "ativo": true,
   "data": "2026-12-10T22:00:13.000Z"
