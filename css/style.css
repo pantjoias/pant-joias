@@ -377,3 +377,4 @@ a.btn-add { display: flex; align-items: center; justify-content: center; }
 .aviso-retirada { color: var(--ouro-escuro); }
 .info-retirada .link-sublinhado { display: inline-block; margin-top: 6px; font-size: 14px; }
 .form-pedido [hidden] { display: none !important; }
+.aviso-cartao { margin: -6px 0 0; font-size: 13px; color: var(--ouro-escuro); background: var(--marfim); border-left: 3px solid var(--ouro); padding: 8px 12px; }
