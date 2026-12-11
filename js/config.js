@@ -9,7 +9,7 @@ window.LOJA = {
   // Exemplo: 55 + 85 + 999999999  ->  "5585999999999"
   whatsapp: "558192116537",
 
-  instagram: "https://instagram.com/",   // link do seu perfil
+  instagram: "https://www.instagram.com/pantjoias",   // link do seu perfil
   email: "contato@pantjoias.com.br",
 
   // Parcelamento exibido nos produtos (0 = não mostrar)
