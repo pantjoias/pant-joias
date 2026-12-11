@@ -1,0 +1,19 @@
+{
+  "nome": "Anel Aço Inox",
+  "categoria": "aneis",
+  "imagens": [
+    "/img/produtos/Anel Aço Inox.webp"
+  ],
+  "preco": 25,
+  "precoAntigo": null,
+  "material": "Aço inoxidável",
+  "descricao": "Delicado e atemporal, o Anel Solitário é perfeito para quem ama acessórios minimalistas com um toque de brilho. Seu detalhe em pedra valoriza as mãos com elegância e sofisticação. Ideal para o dia a dia, encontros e ocasiões especiais, combinando facilmente com diferentes estilos e composições.",
+  "detalhes": [],
+  "tamanhos": [
+    "20"
+  ],
+  "selo": "",
+  "destaque": true,
+  "ativo": true,
+  "data": "2026-12-10T21:49:00"
+}
