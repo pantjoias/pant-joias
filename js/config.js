@@ -10,7 +10,7 @@ window.LOJA = {
   whatsapp: "558192116537",
 
   instagram: "https://www.instagram.com/pantjoias",   // link do seu perfil
-  email: "contato@pantjoias.com.br",
+  email: "pantjoias@gmail.com",
 
   // Parcelamento exibido nos produtos (0 = não mostrar)
   parcelasSemJuros: 0,
