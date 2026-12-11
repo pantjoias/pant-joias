@@ -537,6 +537,7 @@
             ${htmlRetirada(entrega !== "Retirada")}
             <label id="campo-end" ${entrega === "Retirada" ? "hidden" : ""}>Endereço com CEP<textarea class="campo" id="endereco" autocomplete="street-address" placeholder="Rua, número, bairro, cidade, CEP"></textarea></label>
             <label>Forma de pagamento<select class="campo" id="pagamento">${L.formasPagamento.map((f) => `<option ${f === pagamento ? "selected" : ""}>${esc(f)}</option>`).join("")}</select></label>
+            ${L.avisoCartao ? `<p class="aviso-cartao" id="aviso-cartao" ${/cart/i.test(pagamento) ? "" : "hidden"}>${esc(L.avisoCartao)}</p>` : ""}
             <label>Observações (opcional)<input class="campo" id="obs" placeholder="Ex.: é para presente"></label>
             <button class="btn btn-whats btn-bloco" type="submit">${ICONE.whats.replace("<svg", '<svg width="20" height="20"')} Finalizar pedido pelo WhatsApp</button>
             <p class="pequeno" id="erro-form" style="color:#a23b2a" hidden></p>
@@ -552,7 +553,7 @@
     });
     alvo.addEventListener("change", (e) => {
       if (e.target.name === "entrega") { entrega = e.target.value; $("#campo-end").hidden = entrega === "Retirada"; const r = $("#info-retirada"); if (r) r.hidden = entrega !== "Retirada"; }
-      if (e.target.id === "pagamento") pagamento = e.target.value;
+      if (e.target.id === "pagamento") { pagamento = e.target.value; const av = $("#aviso-cartao"); if (av) av.hidden = !/cart/i.test(pagamento); }
     });
     alvo.addEventListener("submit", (e) => {
       e.preventDefault();
@@ -571,7 +572,7 @@
         `Olá, *${L.nome}*! Gostaria de fazer um pedido:`, "", ...linhas, "",
         `*Total: ${real(Sacola.total())}*`, "",
         `Nome: ${nome}`, `Recebimento: ${entrega}`, entrega === "Entrega" ? `Endereço: ${end}` : (L.retirada ? `Local de retirada: ${textoRetirada()}` : ""),
-        `Pagamento: ${pagamento}`, obs ? `Obs.: ${obs}` : "",
+        `Pagamento: ${pagamento}${/cart/i.test(pagamento) ? " (combinar link ou maquininha)" : ""}`, obs ? `Obs.: ${obs}` : "",
       ].filter((l, i, arr) => l !== "" || arr[i - 1] !== "").join("\n");
       // abre o WhatsApp; se o navegador bloquear, mostra um link para tocar
       erro.innerHTML = `<a class="link-sublinhado" style="color:var(--whats)" href="${linkWhats(msg)}" target="_blank" rel="noopener">Pedido pronto — toque aqui para abrir o WhatsApp</a>`;
