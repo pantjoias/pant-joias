@@ -474,6 +474,22 @@
     return desenhar;
   }
 
+  // Endereço de retirada (dados em js/config.js)
+  const textoRetirada = () => { const r = L.retirada || {}; return [r.endereco, r.cidade, r.cep && `CEP ${r.cep}`].filter(Boolean).join(", "); };
+  function htmlRetirada(oculto) {
+    const r = L.retirada;
+    if (!r || !r.endereco) return "";
+    const mapa = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(textoRetirada())}`;
+    return `<div class="info-retirada" id="info-retirada" ${oculto ? "hidden" : ""}>
+      <div class="opcao-titulo">Local de retirada</div>
+      <p><b>${esc(r.endereco)}</b><br>${esc(r.cidade)}${r.cep ? ` · CEP ${esc(r.cep)}` : ""}</p>
+      ${r.referencia ? `<p class="pequeno">Referência: ${esc(r.referencia)}</p>` : ""}
+      ${r.horario ? `<p class="pequeno">Horário: ${esc(r.horario)}</p>` : ""}
+      ${r.observacao ? `<p class="aviso-retirada">${esc(r.observacao)}</p>` : ""}
+      <a class="link-sublinhado" href="${mapa}" target="_blank" rel="noopener">Ver no mapa</a>
+    </div>`;
+  }
+
   function paginaCarrinho() {
     const alvo = $("#carrinho");
     let entrega = "Entrega", pagamento = L.formasPagamento[0];
@@ -518,6 +534,7 @@
             <label>Seu nome<input class="campo" id="nome" autocomplete="name" required></label>
             <div><div class="opcao-titulo">Como prefere receber?</div>
               <div class="radios">${["Entrega", "Retirada"].map((o) => `<label><input type="radio" name="entrega" value="${o}" ${o === entrega ? "checked" : ""}>${o}</label>`).join("")}</div></div>
+            ${htmlRetirada(entrega !== "Retirada")}
             <label id="campo-end" ${entrega === "Retirada" ? "hidden" : ""}>Endereço com CEP<textarea class="campo" id="endereco" autocomplete="street-address" placeholder="Rua, número, bairro, cidade, CEP"></textarea></label>
             <label>Forma de pagamento<select class="campo" id="pagamento">${L.formasPagamento.map((f) => `<option ${f === pagamento ? "selected" : ""}>${esc(f)}</option>`).join("")}</select></label>
             <label>Observações (opcional)<input class="campo" id="obs" placeholder="Ex.: é para presente"></label>
@@ -534,7 +551,7 @@
       if (r) { Sacola.alterar(+r.dataset.rem, 0); desenhar(); }
     });
     alvo.addEventListener("change", (e) => {
-      if (e.target.name === "entrega") { entrega = e.target.value; $("#campo-end").hidden = entrega === "Retirada"; }
+      if (e.target.name === "entrega") { entrega = e.target.value; $("#campo-end").hidden = entrega === "Retirada"; const r = $("#info-retirada"); if (r) r.hidden = entrega !== "Retirada"; }
       if (e.target.id === "pagamento") pagamento = e.target.value;
     });
     alvo.addEventListener("submit", (e) => {
@@ -553,7 +570,7 @@
       const msg = [
         `Olá, *${L.nome}*! Gostaria de fazer um pedido:`, "", ...linhas, "",
         `*Total: ${real(Sacola.total())}*`, "",
-        `Nome: ${nome}`, `Recebimento: ${entrega}`, entrega === "Entrega" ? `Endereço: ${end}` : "",
+        `Nome: ${nome}`, `Recebimento: ${entrega}`, entrega === "Entrega" ? `Endereço: ${end}` : (L.retirada ? `Local de retirada: ${textoRetirada()}` : ""),
         `Pagamento: ${pagamento}`, obs ? `Obs.: ${obs}` : "",
       ].filter((l, i, arr) => l !== "" || arr[i - 1] !== "").join("\n");
       // abre o WhatsApp; se o navegador bloquear, mostra um link para tocar
