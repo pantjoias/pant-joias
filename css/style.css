@@ -368,3 +368,12 @@ a.btn-add { display: flex; align-items: center; justify-content: center; }
   .cj-mais { font-size: 24px; margin-top: 14%; }
   .cj-info { font-size: 13px; }
 }
+
+/* ---------- Local de retirada ---------- */
+.info-retirada { background: var(--marfim); border: 1px solid var(--linha); border-left: 3px solid var(--ouro); padding: 14px 16px; font-size: 14px; }
+.info-retirada[hidden] { display: none; }
+.info-retirada p { margin: 4px 0; }
+.info-retirada b { font-weight: 500; font-size: 15px; }
+.aviso-retirada { color: var(--ouro-escuro); }
+.info-retirada .link-sublinhado { display: inline-block; margin-top: 6px; font-size: 14px; }
+.form-pedido [hidden] { display: none !important; }
