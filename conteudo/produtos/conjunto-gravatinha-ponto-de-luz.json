@@ -2,20 +2,18 @@
   "nome": "Conjunto Gravatinha Ponto de Luz",
   "categoria": "conjuntos",
   "imagens": [
-    {
-      "foto": "/img/produtos/conjunto-gravatinha-ponto-de-luz-1.webp"
-    }
+    "/img/produtos/conjunto-gravatinha-ponto-de-luz-1.webp"
   ],
   "preco": 39.99,
+  "precoAntigo": null,
   "material": "Aço inoxidável",
   "descricao": "Delicado e elegante, o Conjunto Ponto de Luz é perfeito para quem ama acessórios que nunca saem de moda. Com detalhes brilhantes que iluminam o visual, é ideal para o dia a dia e ocasiões especiais. Uma combinação charmosa e versátil para deixar qualquer produção ainda mais sofisticada.",
   "detalhes": [
-    {
-      "detalhe": "Acompanha colar e par de brincos"
-    }
+    "Acompanha colar e par de brincos"
   ],
   "tamanhos": [],
-  "destaque": true,
+  "selo": "",
+  "destaque": false,
   "ativo": true,
   "data": "2026-12-10T19:13:20.000Z"
 }
