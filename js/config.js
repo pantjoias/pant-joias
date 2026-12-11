@@ -20,4 +20,14 @@ window.LOJA = {
   freteGratisAcimaDe: 299, // 0 = não exibir aviso de frete grátis
 
   formasPagamento: ["Pix", "Cartão de crédito", "Cartão de débito", "Dinheiro"],
+
+  // Local de retirada (aparece na sacola quando a cliente escolhe "Retirada")
+  retirada: {
+    endereco: "Rua Joaquim Gomes de Melo, 166 – Cajá",
+    referencia: "Na rua do Alex Moto Táxi",
+    cidade: "Carpina – PE",
+    cep: "55813-210",
+    horario: "",          // ex.: "Seg a sex, 9h às 18h"
+    observacao: "Avise pelo WhatsApp antes de vir buscar.",
+  },
 };
