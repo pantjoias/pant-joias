@@ -184,7 +184,7 @@
             <div><h4>Atendimento</h4><ul>
               <li><a href="${linkWhats("Olá! Vim pelo site da Pant Joias.")}" target="_blank" rel="noopener">WhatsApp</a></li>
               <li><a href="${esc(L.instagram)}" target="_blank" rel="noopener">Instagram</a></li>
-              <li>${esc(L.email)}</li></ul></div>
+              <li><a href="mailto:${esc(L.email)}">${esc(L.email)}</a></li></ul></div>
             <div><h4>Compra</h4><ul>
               <li><a href="carrinho.html">Minha sacola</a></li>
               <li>${esc(L.formasPagamento.join(" · "))}</li></ul></div>
