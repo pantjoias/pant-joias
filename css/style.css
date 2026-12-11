@@ -387,3 +387,6 @@ a.btn-add { display: flex; align-items: center; justify-content: center; }
 .produto-info .precos { min-height: 1.6em; }
 .produto .btn-add { margin-top: auto; }
 .produto-info .precos + .parcela, .produto-info .precos:last-of-type { margin-bottom: 12px; }
+/* Botão do WhatsApp acima do selo do Netlify (canto inferior direito) */
+.whats-flutuante { bottom: 76px; }
+@media (max-width: 600px) { .whats-flutuante { bottom: 72px; right: 16px; width: 56px; height: 56px; } .toast { bottom: 80px; } }
