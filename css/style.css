@@ -390,3 +390,32 @@ a.btn-add { display: flex; align-items: center; justify-content: center; }
 /* Botão do WhatsApp acima do selo do Netlify (canto inferior direito) */
 .whats-flutuante { bottom: 84px; }
 @media (max-width: 600px) { .whats-flutuante { bottom: 84px; right: 16px; width: 56px; height: 56px; } .toast { bottom: 80px; } }
+
+/* =========================================================
+   Acabamento arredondado (v2)
+   ========================================================= */
+:root { --raio-card: 16px; }
+.btn, .produto .btn-add, a.btn-add { border-radius: 999px; }
+.produto .btn-add { min-height: 46px; font-weight: 500; letter-spacing: .02em; transition: background .25s, color .25s, transform .2s; }
+.produto .btn-add:active, .btn:active { transform: scale(.98); }
+.campo, select.campo { border-radius: 12px; }
+.busca { border-radius: 999px; padding-left: 18px; }
+.form-pedido textarea.campo { border-radius: 14px; }
+.qtd { border-radius: 999px; overflow: hidden; }
+.tamanhos button { border-radius: 50%; }
+.radios label { border-radius: 999px; padding-inline: 18px; }
+.produto-foto, .foto-cat, .foto-principal, .miniaturas button, .cj-foto, .item img { border-radius: var(--raio-card); overflow: hidden; }
+.miniaturas button { border-radius: 12px; }
+.produto-foto { transition: box-shadow .35s; }
+.produto:hover .produto-foto { box-shadow: 0 14px 32px rgba(26, 22, 19, .12); }
+.selo { border-radius: 999px; padding: 5px 12px; }
+.desconto { position: absolute; top: 12px; right: 12px; z-index: 2; background: var(--ouro); color: #fff; font-size: 12px; font-weight: 500; padding: 5px 11px; border-radius: 999px; letter-spacing: .02em; }
+.cj-tag { border-radius: 999px; padding: 3px 10px; }
+.economia { display: inline-block; margin-top: 10px; font-size: 13px; color: var(--ouro-escuro); background: #f0e5d3; padding: 5px 14px; border-radius: 999px; }
+.resumo, .cj { border-radius: 20px; }
+.info-retirada { border-radius: 14px; }
+.aviso-cartao { border-radius: 12px; }
+.toast { border-radius: 999px; padding: 12px 22px; }
+.hero-foto img { border-radius: 20px; }
+.hero-foto::before { border-radius: 20px; }
+.chip { min-height: 40px; }
