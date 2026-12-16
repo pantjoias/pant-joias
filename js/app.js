@@ -222,10 +222,12 @@
   function cartaoProduto(p) {
     const url = `produto.html#${p.id}`;
     const selo = p.selo ? `<span class="selo${p.precoAntigo ? " oferta" : ""}">${esc(p.selo)}</span>` : "";
+    const pct = p.preco && p.precoAntigo > p.preco ? Math.round((1 - p.preco / p.precoAntigo) * 100) : 0;
+    const desconto = pct >= 1 ? `<span class="desconto">-${pct}%</span>` : "";
     return `
       <article class="produto">
         <a class="produto-foto" href="${url}" aria-label="${esc(p.nome)}">
-          ${selo}
+          ${selo}${desconto}
           ${p.imagens.slice(0, 2).map((src, i) => `<img src="${esc(src)}" alt="${i ? "" : esc(p.nome)}" loading="lazy" width="800" height="800">`).join("")}
         </a>
         <div class="produto-info">
@@ -376,6 +378,7 @@
           <div class="sobretitulo">${esc(nomeCategoria(p.categoria))} · ${esc(p.material)}</div>
           <h1>${esc(p.nome)}</h1>
           ${htmlPrecos(p)}
+          ${p.preco && p.precoAntigo > p.preco ? `<span class="economia">Você economiza ${real(p.precoAntigo - p.preco)}</span>` : ""}
           <p class="descricao">${esc(p.descricao)}</p>
           ${p.tamanhos ? `<div class="opcao"><div class="opcao-titulo">Tamanho do aro</div>
             <div class="tamanhos">${p.tamanhos.map((t) => `<button data-tam="${esc(t)}" aria-pressed="false">${esc(t)}</button>`).join("")}</div>
